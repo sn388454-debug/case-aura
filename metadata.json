@@ -1,0 +1,6 @@
+{
+  "name": "Casa Aura",
+  "description": "Warm, minimal, and affordable luxury home decor crafted for modern Indian homes. Discover ceramics, lighting, wall art, mirrors, cushions, planters, and organizers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
